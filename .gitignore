@@ -1,0 +1,9 @@
+# dependencias principales
+node_modules/
+
+# salida de build
+dist/
+
+# archivos del sistema
+.DS_Store
+.env
